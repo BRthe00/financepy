@@ -1,3 +1,8 @@
+## Capturas de tela
+
+![Menu do FinancePy](menu.png)
+
+
 # FinancePy
 
 Sistema de controle financeiro pessoal que roda no terminal, feito com Python e SQLite. É o meu primeiro projeto de programação com banco de dados. Primeiro projeto completo após 6 meses de estudo, desenvolvido do zero sem geração de código por IA para consolidar os fundamentos.
